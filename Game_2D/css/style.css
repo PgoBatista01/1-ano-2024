@@ -1,0 +1,78 @@
+ body{
+  background-image: url("../imagens/mapa_de_Pacman.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 600px;
+  width: 500px;
+  overflow: hidden;
+ }
+.link{
+  background: url("../imagens/Link_zelda.png") -0px -921px;
+  height: 120px; 
+  width: 120px; 
+  margin: 0;
+  position: absolute;
+  top: 20%;
+  left: 0%;
+  animation: link 1s steps(10) infinite,
+  link-2 5s steps(1) infinite,
+  andar 5s linear infinite;
+}
+
+@keyframes link{
+  0%{
+    background-position-x: 0px;
+  }
+  100%{
+    background-position-x: 1200px;
+  }
+}
+
+@keyframes link-2{
+  0%{
+    background-position-y: -921px;
+  }
+  27%{
+    background-position-y: -531px;
+  }
+  37%{
+    background-position-y: -921px;
+  }
+  63%{
+    background-position-y: -780px
+  }
+  73%{
+    background-position-y: -921px
+  }
+  100%{
+    background-position-y: -921px;
+  }
+}
+
+@keyframes andar {
+  0%{
+    left: -10%;
+    top: 23%;
+  }
+  27%{
+    left: 30%;
+    top: 23%
+  }
+  37%{
+    left: 30%;
+    top: 47%
+  }
+  63%{
+    left: 62%;
+    top: 47%;
+  }
+  73%{
+    left: 62%;
+    top: 23%;
+  } 
+  100%{
+    left: 100%;
+    top: 23%;
+  }
+}

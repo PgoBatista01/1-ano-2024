@@ -1,0 +1,109 @@
+body{
+    background-color: #c505fa;
+}
+
+table{
+    border: solid 2px #000;
+    background-color: #101b10;
+    position: absolute;
+    margin: 0;
+    top: 50%;
+	left: 50%;
+    transform: translate(-50%, -50%)
+}
+
+div{
+    width:200px;
+    height:120px;
+    background-color: #a018ef;
+}
+
+.rosa_vermelha:active{
+    background-image: url("../imgs/rosa.webp");
+    background-size: cover;
+}
+
+.girassol:active{
+    background-image: url("../imgs/girassol.jfif");
+    background-size: cover;
+}
+
+.hibisco:active{
+    background-image: url("../imgs/hibisco.jpg");
+    background-size: cover;
+}
+
+.hortencia:active{
+    background-image: url("../imgs/hortencias.jpg");
+    background-size: cover;
+}
+
+.copodeleite:active{
+    background-image: url("../imgs/copodeleite.jpg");
+    background-size: cover;
+}
+
+.lotus:active{
+    background-image: url("../imgs/lotus.jpg");
+    background-size: cover;
+}
+
+.orquidea:active{
+    background-image: url("../imgs/orquidea.jpg");
+    background-size: cover;
+}
+
+.lirio:active{
+    background-image: url("../imgs/lirio.jpg");
+    background-size: cover;
+}
+
+.cravo:active{
+    background-image: url("../imgs/Cravo.jpg");
+    background-size: cover;
+}
+
+.tulipa:active{
+    background-image: url("../imgs/tulipa.jpg");
+    background-size: cover;
+}
+
+.gerbera:active{
+    background-image: url("../imgs/gerbera.jfif");
+    background-size: cover;
+}
+
+.rosa_azul:active{
+    background-image: url("../imgs/rosaazuis.jfif");
+    background-size: cover;
+}
+
+.narciso:active{
+    background-image: url("../imgs/narciso.jpg");
+    background-size: cover;
+}
+
+.azaleia:active{
+    background-image: url("../imgs/azaleia.jpg");
+    background-size: cover;
+}
+
+.papoula:active{
+    background-image: url("../imgs/poppy.jpg");
+    background-size: cover;
+}
+
+.crisantemo:active{
+    background-image: url("../imgs/crisantemo.jpg");
+    background-size: cover;
+}
+
+.dalia:active{
+    background-image: url("../imgs/dalia.jfif");
+    background-size: cover;
+}
+
+.geranio:active{
+    background-image: url("../imgs/geranio.jfif");
+    background-size: cover;
+}
