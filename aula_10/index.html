@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, 
+     initial-scale=1.0">
+    <title>Inscrição</title>
+</head>
+<body>
+    <h1>Inscrição para vestibular</h1>
+    <form action="/destino.php">
+        <label>Primeiro nome:</label><br>
+        <input type="text"><br><br>
+        <label>Data de nascimento:</label><br>
+        <input type="date"><br><br>
+        <label>Idade</label><br>
+        <input type="number"><br>
+        <label>CPF:</label><br>
+        <input type="number"><br><br>
+        <label>sexo</label><br>
+        <input type="radio"><label>Feminino</label><br>
+        <input type="radio"><label>Masculino</label><br><br>
+        <label>E-mail:</label><br>
+        <input type="email"><br><br>
+        <label>Telefone</label><br>
+        <input type="tel"><br><br>
+        <fieldset>
+            <legend>escolha um curso:</legend>
+              <select name="uf">
+                  <optgroup label="CURSOS">
+                      <option value="engenhariamecanica">Engenharia Mecanica</option>
+                      <option value="agronomia">Agronomia</option>
+                      <option value="medicina">Medicina</option>
+                      <option value="arquitetura">Arquitetura</option>
+                  </optgroup>				
+            </select>
+        </fieldset>
+        <label>periodo</label><br>
+        <input type="checkbox"><label>manhã</label><br>
+        <input type="checkbox"><label>tarde</label><br>
+        <input type="checkbox"><label>noite</label><br>
+        <label>Historico Escolar</label><br>
+        <input type="file"><br><br>
+        <label>foto</label><br>
+        <input type="image"><br><br>
+        <label>Comprovante de pagamento:</label><br>
+        <input type="image"><br><br>
+         *ao clicar em enviar você estara confirmando a sua inscrição no vestibular*<br><br>
+        <label>Enviar</label><br>
+        <input type="submit" value="Enviar"><br><br>
+        
+</body>
+</html>
